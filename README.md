@@ -3,6 +3,8 @@
 >
 > `@polar-sh/ingestion` now lives in [our monorepo](https://github.com/polarsource/polar/tree/main/clients/packages/ingestion).
 >
+> Version 0.4.2 was the last release from this repository. Releases from 0.5.0 onward come from the monorepo. 0.5.0 needs Node 24 or later and `@polar-sh/sdk` 1.3.1 or later installed next to it. See the [changelog](https://github.com/polarsource/polar/blob/main/clients/packages/ingestion/CHANGELOG.md) for upgrade notes.
+>
 > For more information, see the [ingestion strategies documentation](https://polar.sh/docs/features/usage-based-billing/ingestion-strategies/ingestion-strategy).
 
 # @polar-sh/ingestion
