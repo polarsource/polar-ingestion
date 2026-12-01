@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is closed.**
+>
+> `@polar-sh/ingestion` now lives in [our monorepo](https://github.com/polarsource/polar/tree/main/clients/packages/ingestion).
+>
+> For more information, see the [ingestion strategies documentation](https://polar.sh/docs/features/usage-based-billing/ingestion-strategies/ingestion-strategy).
+
 # @polar-sh/ingestion
 
 This ingestion framework offers a robust SDK to work with Polar's event ingestion API.
